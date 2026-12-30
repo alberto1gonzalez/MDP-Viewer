@@ -307,6 +307,11 @@ The institutional affiliation identifies the author's academic position and does
 
 12. Licence
 
+MDP Viewer is distributed under the MIT License.
+
+Copyright (c) 2026 Alberto González Díez.
+
+See the [LICENSE](LICENSE) file for the full licence terms.
 A software licence will be specified before the repository is made public.
 
 Until a licence is included, no permission for redistribution or modification should be assumed.
