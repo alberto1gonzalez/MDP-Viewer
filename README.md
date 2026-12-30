@@ -1,3 +1,10 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25794093.svg)](https://doi.org/10.5281/zenodo.25794093)
+
+## How to cite
+
+González Díez, A. (2026). *MDP Viewer* (Version V23.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25794093
+
+
 MDP Viewer
 A MATLAB Tool for Spatial, Spectral and Temporal Analysis of Pressure Distribution Maps
 
